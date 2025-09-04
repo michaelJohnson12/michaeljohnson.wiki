@@ -5,7 +5,7 @@ An [Combodia tourist evisa](https://cambodia-evisa.info/evisa-tourist/) an onlin
 ## What You Need for a Cambodia eVisa
 To apply for an eVisa, you need some basic documents and information:
 1. Passport
-<img width="1024" height="709" alt="image 6 -pica" src="https://github.com/user-attachments/assets/f0dd9f22-8448-4cab-817f-27ac168b845a" />
+<img width="1200" height="700" alt="Untitled design" src="https://github.com/user-attachments/assets/7d8ba4fb-8347-47ed-86e6-40faa4005b1f" />
 
 Your passport should be valid for six months or more from the day you arrive in Cambodia. It should have at least one blank page for your visa.
 

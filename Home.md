@@ -5,7 +5,7 @@ An eVisa is an online visa that lets tourists enter Cambodia easily. You do not 
 ## What You Need for a Cambodia eVisa
 To apply for an eVisa, you need some basic documents and information:
 1. Passport
-![passport](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjlfcdYKINUY9mKaOCtPGxFSkynGdudeHPUsXqdvruWAR0IRtp7mNFIxBiK8m1gX0cP_4ThL5VOKUCbjm63QYaG1u-bwNRzKZHBMWVyahrS-MJk_-BK_bDDsxzevP_6OC-Yx9NKUJU-JgY/?imgmax=800)
+<img width="1024" height="709" alt="image 6 -pica" src="https://github.com/user-attachments/assets/f0dd9f22-8448-4cab-817f-27ac168b845a" />
 
 Your passport should be valid for six months or more from the day you arrive in Cambodia. It should have at least one blank page for your visa.
 

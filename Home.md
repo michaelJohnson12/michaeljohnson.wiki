@@ -20,6 +20,8 @@ The eVisa fee is paid online with a debit or credit card. Make sure your card wo
 These are the main Combodia evisa application requirement details. If you prepare them carefully, your application will go smoothly.
 ## Who Can Apply for a Tourist eVisa
 Not everyone can get an eVisa. To be eligible:
+![depositphotos12280326xl-1717552903561](https://github.com/user-attachments/assets/11e86aec-c3fa-4463-9836-e26f8d75577e)
+
 You must be visiting for tourism only.
 
 You should not have serious criminal records.
@@ -31,8 +33,6 @@ Your country must be on the list of eVisa-approved countries.
 Checking these rules before applying will reduce the chance of your application being rejected.
 ## How to Apply Combodia evisa Online
 Applying for a Cambodia eVisa is easy if you follow these steps:
-![images (37)](https://github.com/user-attachments/assets/d925012b-38f9-446c-b916-656cea10d470)
-
 Choose a reliable website – Make sure it is secure.
 Fill in your details – Add your name, passport number, nationality, and travel dates.
 

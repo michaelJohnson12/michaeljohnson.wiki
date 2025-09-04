@@ -1,7 +1,7 @@
 Cambodia is a beautiful country full of history, culture, and amazing places to see. From the famous Angkor Wat temple to peaceful beaches, it is a top choice for travelers. If you want to visit Cambodia, it is important to know the Cambodia eVisa Application Requirements for Tourists. This will help you get your visa without problems and enjoy your trip.
 ![combodia](https://www.planetware.com/wpimages/2020/07/cambodia-phnom-penh-top-attractions-royal-palace.jpg)
 ## Why Tourists Need an eVisa
-An eVisa is an online visa that lets tourists enter Cambodia easily. You do not need to wait in long lines at the airport. The eVisa is for short visits and is mostly used for tourism. Applying online saves time and ensures your details are correct before you travel.
+An [Combodia tourist evisa](https://cambodia-evisa.info/evisa-tourist/) an online visa that lets tourists enter Cambodia easily. You do not need to wait in long lines at the airport. The eVisa is for short visits and is mostly used for tourism. Applying online saves time and ensures your details are correct before you travel.
 ## What You Need for a Cambodia eVisa
 To apply for an eVisa, you need some basic documents and information:
 1. Passport
@@ -54,7 +54,7 @@ Apply early so you get your eVisa before travel.
 Check that your travel dates do not go over the allowed stay.
 
 Keep a printed and digital copy of your eVisa.
-These points are part of the Cambodia eVisa Application Requirements for Tourists and help your trip go without trouble.
+These points are part of the [Cambodia eVisa Application Requirements](https://cambodia-evisa.info/visa-requirements/) for Tourists and help your trip go without trouble.
 ## Common Questions About Cambodia eVisa
 1. How long is the eVisa valid?
  It is valid for 90 days from issue, and allows a 30-day stay.
